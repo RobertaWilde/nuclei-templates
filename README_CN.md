@@ -83,6 +83,7 @@ Nuclei 模板为野外被积极利用的漏洞提供覆盖:
 -----
 
 详细的文档请访问我们的网站[https://nuclei.projectdiscovery.io](https://nuclei.projectdiscovery.io),在我们网站的详细文档中,我们提供了如何创建模板的具体方法,并且也提供了相应的示例模板来帮助您更好地理解模板的开发以及运行原理.
+模板前置依赖的声明方式和执行顺序请参见 [Template Dependencies](TEMPLATE-DEPENDENCIES.md).
 
 💪 贡献
 -----

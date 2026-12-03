@@ -8,6 +8,8 @@ info:
   reference:
     - https://melbadry9.gitbook.io/blog/dangling-dns/xyz-services/ddns-worksites
   metadata:
+    dependencies:
+      - id: detect-worksites
     verified: true
     max-request: 2
   tags: takeover,dns,vuln

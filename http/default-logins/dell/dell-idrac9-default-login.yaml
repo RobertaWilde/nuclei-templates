@@ -11,6 +11,8 @@ info:
   classification:
     cwe-id: cwe-798
   metadata:
+    dependencies:
+      - id: dell-idrac9-detect
     max-request: 1
   tags: dell,idrac,default-login,vuln
 

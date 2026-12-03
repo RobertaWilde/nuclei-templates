@@ -78,6 +78,8 @@ Nuclei templates provide coverage for vulnerabilities actively exploited in the 
 
 Please navigate to https://nuclei.projectdiscovery.io for detailed documentation to **build** new or your own **custom** templates.
 We have also added a set of templates to help you understand how things work.
+See [Template Dependencies](TEMPLATE-DEPENDENCIES.md) for declaring prerequisite
+templates and executing dependency chains.
 
 💪 Contributions
 -----

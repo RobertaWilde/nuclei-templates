@@ -1,0 +1,17 @@
+{
+  "root": "/home/dev/feedback/uid65631",
+  "B": "/home/dev/feedback/uid65631",
+  "sha": "84a41b0c34ca1dd079284710c6ae786c036a4d66",
+  "wslDistro": "Ubuntu-26.04",
+  "source": {
+    "owner": "projectdiscovery",
+    "repo": "nuclei-templates",
+    "sha": "84a41b0c34ca1dd079284710c6ae786c036a4d66"
+  },
+  "fork": {
+    "owner": "RobertaWilde",
+    "repo": "nuclei-templates",
+    "cloneUrl": "https://github.com/RobertaWilde/nuclei-templates.git"
+  },
+  "at": "2026-12-02T23:23:58.985Z"
+}
